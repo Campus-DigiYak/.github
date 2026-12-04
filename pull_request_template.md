@@ -1,11 +1,11 @@
-## Summary
-- **Member # / Module:** (e.g., Member 4 — `delivery`)
-- **What changed:**
+## What Changed?
+<!-- Briefly describe the feature, fix, or update in this PR -->
 
-## Architectural & Safety Checklist
-- [ ] Changes stay inside my owned module/directories (see `docs/team-15-members.md`)
-- [ ] No cross-module `internal` package imports (Spring Modulith `ModularityTests` passes)
-- [ ] No cross-schema SQL `JOIN`s added
-- [ ] All money fields use integer pesewas (`Money`), never floating point
-- [ ] Endpoints return RFC 7807 `ProblemDetail` errors via `ApiException`
-- [ ] Unit / integration tests added or updated
+## Related Issue / Task
+<!-- Link the issue or ticket number if applicable -->
+
+## Pre-Merge Checklist
+- [ ] My code runs locally without errors
+- [ ] I did NOT commit any `.env` files, API keys, or secrets
+- [ ] I tested my changes thoroughly
+- [ ] Ready for team review
